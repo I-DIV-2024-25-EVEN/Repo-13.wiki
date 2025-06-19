@@ -1,2 +1,0 @@
-Embodied energy calculation:
-``
